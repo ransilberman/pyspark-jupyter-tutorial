@@ -8,7 +8,7 @@ python3.11 --version
 2. Open Python venv (optional)
 ```bash
 python3.11 -m venv .venv3.11
-source .venv3.9/bin/activate
+source .venv3.11/bin/activate
 ```
 3. Install necessary packages
 ```bash
