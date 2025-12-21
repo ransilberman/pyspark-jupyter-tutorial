@@ -1,5 +1,14 @@
 # PySpark Jupyter tutorial
 An easy installation of PySpark on Jupyter
+
+## Prerequisites
+1. Install Java 
+
+Make sure JAVA_HOME is set:
+```bash
+echo $JAVA_HOME
+```
+
 ## Setup
 1. Check your Python3 Version. (In this example, we assume pythonr version 3.11, but you may adjust to higher version.)
 ```bash
