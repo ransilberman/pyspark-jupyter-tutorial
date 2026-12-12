@@ -2,7 +2,7 @@
 An easy installation of PySpark on Jupyter
 
 ## Prerequisites
-1. Install Java 
+1. Install Java and JDK. See: [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
 Make sure JAVA_HOME is set:
 ```bash
